@@ -142,6 +142,7 @@ for sev, count in sorted(severity_counts.items()):
                     # -I → ignore warnings (exit code 0 even if warnings found)
                     # || true → don't fail the pipeline, just capture findings
                     zap.sh -cmd \
+                        -port 8090 \
                         -quickurl $TARGET_URL \
                         -quickprogress \
                         -quickout $(pwd)/zap-report.html || true

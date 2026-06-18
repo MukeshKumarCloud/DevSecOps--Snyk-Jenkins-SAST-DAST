@@ -8,6 +8,11 @@ const app = express();
 app.use(express.urlencoded({ extended: true }));
 app.use(express.json());
 
+// Root route — health check endpoint
+app.get('/', (req, res) => {
+    res.send('<h1>Vulnerable Demo App</h1><p>Endpoints: /user?id=1 | /search?q=test | /file?name=test</p>');
+});
+
 // VULNERABILITY 1: Hardcoded credentials (SAST will catch this)
 const DB_PASSWORD = "admin123";
 const AWS_SECRET_KEY = "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY";
