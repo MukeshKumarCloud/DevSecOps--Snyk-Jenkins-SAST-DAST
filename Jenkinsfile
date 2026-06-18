@@ -150,7 +150,7 @@ for sev, count in sorted(severity_counts.items()):
                     
                     # Count alerts from the report
                     echo "=== ZAP Alert Summary ==="
-                    grep -o 'High\|Medium\|Low\|Informational' zap-report.html | sort | uniq -c || echo "Could not parse ZAP report"
+                    egrep -o 'High|Medium|Low|Informational' zap-report.html | sort | uniq -c || echo "Could not parse ZAP report"
                 '''
             }
         }
