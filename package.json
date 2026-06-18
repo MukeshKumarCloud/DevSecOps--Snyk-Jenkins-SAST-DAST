@@ -1,0 +1,26 @@
+{
+  "name": "devsecops--snyk-jenkins-sast-dast",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MukeshKumarCloud/DevSecOps--Snyk-Jenkins-SAST-DAST.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MukeshKumarCloud/DevSecOps--Snyk-Jenkins-SAST-DAST/issues"
+  },
+  "homepage": "https://github.com/MukeshKumarCloud/DevSecOps--Snyk-Jenkins-SAST-DAST#readme",
+  "dependencies": {
+    "axios": "^0.18.0",
+    "express": "^4.17.1",
+    "lodash": "^4.17.4",
+    "serialize-javascript": "^1.7.0"
+  }
+}
