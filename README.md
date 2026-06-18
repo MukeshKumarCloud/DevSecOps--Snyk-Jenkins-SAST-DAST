@@ -53,10 +53,10 @@ Jenkins Pipeline (Jenkinsfile)
 
 | Before Fix | After Fix (lodash and serialize-javascript upgrade) |
 |---|---|
-| [59] total vulnerabilities | [47] total vulnerabilities |
+| [59] total vulnerabilities | [44] total vulnerabilities |
 | [2] Critical | [2] Critical |
-| [26] High | [18] High |
-| [28] Medium | [24] Medium |
+| [26] High | [17] High |
+| [28] Medium | [22] Medium |
 
 **Key finding:** `lodash@4.17.4` — CVE-2019-10744 (Prototype Pollution, CVSS 9.8)  
 **Remediation:** Upgraded to `lodash@4.17.21`
@@ -476,3 +476,11 @@ zap.sh -cmd -quickurl http://localhost:3000 -quickout zap-report.html
 **Mukesh Kumar** — Senior Cloud Security & Operations Engineer  
 GitHub: [MukeshKumarCloud](https://github.com/MukeshKumarCloud)  
 Certifications: CCSP · AWS SAA · ISC2 CC · RHCSA
+
+## Future Improvements
+
+- [ ] Block PR merges on HIGH/CRITICAL Snyk findings (enforce pipeline as a security gate)
+- [ ] Run ZAP active scan (currently baseline/passive only)
+- [ ] Containerize Jenkins agents and ZAP using Docker
+- [ ] Integrate Semgrep as a second SAST engine for comparison
+- [ ] Add Slack/email notification on critical findings
